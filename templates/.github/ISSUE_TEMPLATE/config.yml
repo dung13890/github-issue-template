@@ -1,0 +1,6 @@
+blank_issues_enabled: true
+contact_links: []
+# Required labels: Create these in your GitHub repo before using templates:
+#   - bugfix
+#   - feature
+#   - task/epic
